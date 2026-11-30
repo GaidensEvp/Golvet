@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-13",
-   "d": "13 nov",
-   "t": "Avstämningsdag för Equinors utdelning i Oslo.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
    "iso": "2026-11-16",
    "d": "16 nov",
    "t": "Avstämningsdag för Equinors utdelning.",
@@ -324,6 +316,14 @@
    ]
   },
   {
+   "iso": "2026-12-03",
+   "d": "1–3 dec",
+   "t": "Nvidias förra vd och chefsjurist väntas höras av den amerikanska kongressen.",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
    "iso": "2026-12-04",
    "d": "4 dec",
    "t": "USA:s nya tilläggstull på polysilikon och solceller träder i kraft.",
@@ -382,6 +382,12 @@
    "iso": "2026-12-09",
    "d": "9 dec",
    "t": "Federal Reserve lämnar nästa räntebesked.",
+   "tickers": []
+  },
+  {
+   "iso": "2026-12-09",
+   "d": "9 dec",
+   "t": "Federal Reserve lämnar räntebesked.",
    "tickers": []
   },
   {
