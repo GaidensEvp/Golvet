@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-16",
-   "d": "16 nov",
-   "t": "Avstämningsdag för Equinors utdelning.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
    "iso": "2026-11-17",
    "d": "17 nov",
    "t": "SKF Vertevo håller kapitalmarknadsdag inför börsnoteringen.",
@@ -308,6 +300,14 @@
    ]
   },
   {
+   "iso": "2026-12-02",
+   "d": "2 dec",
+   "t": "Nvidias chefsjurist Tim Teter hörs av kongressen.",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
    "iso": "2026-12-03",
    "d": "1-3 dec",
    "t": "Nvidias tidigare vd väntas höras av den amerikanska kongressen.",
@@ -319,6 +319,14 @@
    "iso": "2026-12-03",
    "d": "1–3 dec",
    "t": "Nvidias förra vd och chefsjurist väntas höras av den amerikanska kongressen.",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "iso": "2026-12-03",
+   "d": "3 dec",
+   "t": "Senatens bankutskott har begärt en offentlig utfrågning av Jensen Huang.",
    "tickers": [
     "NVDA"
    ]
@@ -342,6 +350,12 @@
    "iso": "2026-12-04",
    "d": "4 dec",
    "t": "USA:s arbetsmarknadsrapport för november publiceras.",
+   "tickers": []
+  },
+  {
+   "iso": "2026-12-04",
+   "d": "4 dec",
+   "t": "Amerikansk novemberjobbsrapport.",
    "tickers": []
   },
   {
@@ -408,6 +422,12 @@
     "SHB-A",
     "SWED-A"
    ]
+  },
+  {
+   "iso": "2026-12-17",
+   "d": "17 dec",
+   "t": "ECB:s räntebesked och EU-toppmöte om Lagardes efterträdare.",
+   "tickers": []
   }
  ]
 }

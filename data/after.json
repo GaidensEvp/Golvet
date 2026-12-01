@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "key": "2026-11-16|avstämningsdag för equinors ",
-   "iso": "2026-11-16",
-   "d": "16 nov",
-   "t": "Avstämningsdag för Equinors utdelning.",
-   "s": "Avstämningsdagen passerade som planerat den 16 november. Utdelningen betalas ut den 25 november 2026, enligt Equinors tidigare offentliggjorda utdelningsschema.",
-   "tickers": [
-    "EQNR"
-   ],
-   "added": "2026-11-17"
-  },
-  {
    "key": "2026-11-17|skf vertevo håller kapitalma",
    "iso": "2026-11-17",
    "d": "17 nov",
@@ -190,6 +179,15 @@
     "SKF-B"
    ],
    "added": "2026-11-26"
+  },
+  {
+   "key": "2026-11-29|k5",
+   "iso": "2026-11-29",
+   "d": "29 nov",
+   "t": "OPEC+-gruppens fullständiga ministermöte.",
+   "s": "Mötet slutade enligt flera källor utan ett fastställt 2027-ramverk för produktionskvoter, sedan Irak ifrågasatt sin tilldelade produktionskapacitet. Beslutet sköts upp till ett nytt möte i juni 2027, med en oberoende kapacitetsgranskning klar tidigast i slutet av mars 2027 (enligt Rigzone och Proactive Investors, 29–30 november). Oljepriset har fallit kraftigt i november i spåren av osäkerheten.",
+   "tickers": [],
+   "added": "2026-12-01"
   }
  ]
 }
