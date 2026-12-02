@@ -1,86 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "SKF Vertevo håller kapitalmarknadsdag inför börsnoteringen.",
-   "tickers": [
-    "SKF-B"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar nästa kvartal.",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nästa stora kvartalsrapport i halvledarsektorn väntas.",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar sitt tredje kvartal, och SKF håller kapitalmarknadsdag för avknoppningen SKF Vertevo.",
-   "tickers": [
-    "NVDA",
-    "SKF-B"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia väntas rapportera sitt tredje kvartal.",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Kvartalsrapport väntas från en stor halvledaraktör.",
-   "tickers": [
-    "AMD",
-    "MRVL",
-    "NVDA"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar för tredje kvartalet.",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL"
-   ]
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Home Depot rapporterar kvartalssiffror.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar kvartalsresultat efter börsens stängning.",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL",
-    "LITE"
-   ]
-  },
-  {
    "iso": "2026-11-18",
    "d": "18 nov",
    "t": "Alfa Lavals kapitalmarknadsdag, med fokus på bland annat datacenterrelaterade affärer.",
@@ -332,6 +252,14 @@
    ]
   },
   {
+   "iso": "2026-12-03",
+   "d": "3 dec",
+   "t": "Senatens bankutskott har enligt uppgift begärt en offentlig utfrågning av Nvidias förra vd Jensen Huang (datum omtvistat i källorna).",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
    "iso": "2026-12-04",
    "d": "4 dec",
    "t": "USA:s nya tilläggstull på polysilikon och solceller träder i kraft.",
@@ -427,6 +355,12 @@
    "iso": "2026-12-17",
    "d": "17 dec",
    "t": "ECB:s räntebesked och EU-toppmöte om Lagardes efterträdare.",
+   "tickers": []
+  },
+  {
+   "iso": "2026-12-18",
+   "d": "18 dec",
+   "t": "Bank of Japans räntebesked.",
    "tickers": []
   }
  ]

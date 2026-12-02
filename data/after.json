@@ -1,104 +1,6 @@
 {
  "items": [
   {
-   "key": "2026-11-17|skf vertevo håller kapitalma",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "SKF Vertevo håller kapitalmarknadsdag inför börsnoteringen.",
-   "s": "SKF höll kapitalmarknadsdagen i Stockholm den 17 november som planerat, inför börsnoteringen av bilverksamheten SKF Vertevo den 1 december. Aktien föll ändå dagen efter, ett mönster av svag kursreaktion på goda nyheter som upprepats sedan bolagets Q3-rapport.",
-   "tickers": [
-    "SKF-B"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nvidia rapporterar nästa kva",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar nästa kvartal.",
-   "s": "Nvidia rapporterade efter börsens stängning den 17 november och slog förväntningarna rejält: omsättningen blev 115,8 miljarder dollar (+103 procent å/å) och guidningen för nästa kvartal höjdes till 130 miljarder dollar. Aktien steg omkring 4,5 procent i efterhandeln, enligt CNBC och Investing.com (18/11).",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nästa stora kvartalsrapport ",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nästa stora kvartalsrapport i halvledarsektorn väntas.",
-   "s": "Rapporten kom från Nvidia efter börsens stängning den 17 november och blev klart starkare än väntat, med en omsättningsökning på 103 procent och en höjd prognos. Marvell och AMD, som båda fallit kraftigt inför rapporten, reste sig delvis redan under tisdagens handel enligt Yahoo Finance.",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nvidia rapporterar sitt tred",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar sitt tredje kvartal, och SKF håller kapitalmarknadsdag för avknoppningen SKF Vertevo.",
-   "s": "Båda händelserna genomfördes som planerat den 17 november. Nvidia slog förväntningarna rejält och steg i efterhandeln, medan SKF höll sin kapitalmarknadsdag men såg aktien falla dagen efter, enligt CNBC (18/11).",
-   "tickers": [
-    "NVDA",
-    "SKF-B"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nvidia väntas rapportera sit",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia väntas rapportera sitt tredje kvartal.",
-   "s": "Nvidia rapporterade som väntat efter börsens stängning den 17 november. Omsättningen blev 115,8 miljarder dollar, upp 103 procent mot året innan, och bolaget höjde sin guidning för fjärde kvartalet klart över analytikernas förväntningar, enligt Benzinga och Investing.com.",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|kvartalsrapport väntas från ",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Kvartalsrapport väntas från en stor halvledaraktör.",
-   "s": "Rapporten kom från Nvidia, som redovisade ett rekordkvartal med 103 procents omsättningstillväxt och en kraftigt höjd prognos för fjärde kvartalet. AMD och Marvell, som handlas i sympati med Nvidia, visade en första stabilisering redan under tisdagens handel.",
-   "tickers": [
-    "AMD",
-    "MRVL",
-    "NVDA"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nvidia rapporterar för tredj",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar för tredje kvartalet.",
-   "s": "Nvidia redovisade den 17 november en omsättning på 115,8 miljarder dollar (+103 procent å/å) och höjde guidningen för fjärde kvartalet till 130 miljarder dollar, klart över konsensus. Aktien steg omkring 4,5 procent i efterhandeln, enligt CNBC (18/11).",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL"
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "key": "2026-11-17|nvidia rapporterar kvartalsr",
-   "iso": "2026-11-17",
-   "d": "17 nov",
-   "t": "Nvidia rapporterar kvartalsresultat efter börsens stängning.",
-   "s": "Nvidia redovisade ett rekordkvartal efter börsens stängning den 17 november, med en omsättning på 115,8 miljarder dollar och en höjd prognos för fjärde kvartalet. Rapporten var den första sedan bolagets vd-skifte den 12 november, enligt CNBC och Benzinga.",
-   "tickers": [
-    "AMD",
-    "NVDA",
-    "MRVL",
-    "LITE"
-   ],
-   "added": "2026-11-18"
-  },
-  {
    "key": "2026-11-18|target rapporterar kvartalsr",
    "iso": "2026-11-18",
    "d": "18 nov",
@@ -188,6 +90,35 @@
    "s": "Mötet slutade enligt flera källor utan ett fastställt 2027-ramverk för produktionskvoter, sedan Irak ifrågasatt sin tilldelade produktionskapacitet. Beslutet sköts upp till ett nytt möte i juni 2027, med en oberoende kapacitetsgranskning klar tidigast i slutet av mars 2027 (enligt Rigzone och Proactive Investors, 29–30 november). Oljepriset har fallit kraftigt i november i spåren av osäkerheten.",
    "tickers": [],
    "added": "2026-12-01"
+  },
+  {
+   "key": "2026-11-30|msci utesluter strategy ur s",
+   "iso": "2026-11-30",
+   "d": "30 nov",
+   "t": "MSCI utesluter Strategy ur sina globala index.",
+   "s": "MSCI bekräftade att Strategy (MicroStrategy) plockas bort från MSCI World, ACWI och USA-indexen efter börsstängning 30 november, sedan bolaget klassats enligt ett nytt regelverk för icke-operativa bolag. Indexfonder väntas sälja omkring 13 miljoner aktier, ungefär 3 procent av utestående aktier, enligt Cointelegraph och Bitcoin Magazine.",
+   "tickers": [],
+   "added": "2026-12-02"
+  },
+  {
+   "key": "2026-11-30|strategy microstrategy utesl",
+   "iso": "2026-11-30",
+   "d": "30 nov",
+   "t": "Strategy (MicroStrategy) utesluts ur MSCI:s globala aktieindex efter börsstängning.",
+   "s": "MSCI bekräftade att Strategy (MicroStrategy) plockas bort från MSCI World, ACWI och USA-indexen efter börsstängning 30 november, sedan bolaget klassats enligt ett nytt regelverk för icke-operativa bolag. Indexfonder väntas sälja omkring 13 miljoner aktier, ungefär 3 procent av utestående aktier, enligt Cointelegraph och Bitcoin Magazine.",
+   "tickers": [],
+   "added": "2026-12-02"
+  },
+  {
+   "key": "2026-12-01|marvell väntas rapportera si",
+   "iso": "2026-12-01",
+   "d": "1 dec",
+   "t": "Marvell väntas rapportera sitt kvartal.",
+   "s": "Marvell rapporterade enligt bolagets egen rapport 1 december rekordintäkter på 3,155 miljarder dollar, en ökning med 52 procent mot året innan, och höjde sin guidning för fjärde kvartalet till omkring 3,90 miljarder dollar. Aktien steg drygt 6 procent dagen efter.",
+   "tickers": [
+    "MRVL"
+   ],
+   "added": "2026-12-02"
   }
  ]
 }
