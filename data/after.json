@@ -1,124 +1,31 @@
 {
  "items": [
   {
-   "key": "2026-11-18|target rapporterar kvartalsr",
-   "iso": "2026-11-18",
-   "d": "18 nov",
-   "t": "Target rapporterar kvartalsresultat.",
-   "s": "Target redovisade enligt Chartmills sammanställning av rapporten en omsättning som missade analytikernas förväntningar, men en vinst per aktie som slog dem. Aktien steg omkring 4 procent i efterföljande handel.",
-   "tickers": [],
-   "added": "2026-11-19"
-  },
-  {
-   "key": "2026-11-18|target rapporterar",
-   "iso": "2026-11-18",
-   "d": "18 nov",
-   "t": "Target rapporterar.",
-   "s": "Target redovisade enligt Chartmills sammanställning av rapporten en omsättning som missade analytikernas förväntningar, men en vinst per aktie som slog dem. Aktien steg omkring 4 procent i efterföljande handel.",
-   "tickers": [],
-   "added": "2026-11-19"
-  },
-  {
-   "key": "2026-11-23|bolidens extra bolagsstämma ",
-   "iso": "2026-11-23",
-   "d": "23 nov",
-   "t": "Bolidens extra bolagsstämma om Nexa Resources-förvärvet.",
-   "s": "Stämman godkände enligt PR Newswire och TipRanks (23/11) styrelsens bemyndigande att emittera cirka 21,4 miljoner nya aktier som vederlag till Votorantim, samt en styrelseplats för Votorantims kandidat. Affären kräver fortsatt regulatoriska godkännanden och väntas slutföras under första kvartalet 2027.",
-   "tickers": [
-    "BOL"
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "key": "2026-11-24|best buy rapporterar kvartal",
-   "iso": "2026-11-24",
-   "d": "24 nov",
-   "t": "Best Buy rapporterar kvartalssiffror.",
-   "s": "Best Buy slog förväntningarna rejält enligt CNBC 24 november: justerad vinst per aktie blev 1,62 dollar mot väntade 1,49, och omsättningen 10,24 miljarder dollar mot väntade 9,9 miljarder. Jämförbar försäljning steg 6,1 procent, den starkaste ökningen på fem år, och bolaget höjde sin helårsprognos.",
-   "tickers": [],
-   "added": "2026-11-26"
-  },
-  {
-   "key": "2026-11-25|equinor betalar ut sin utdel",
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Equinor betalar ut sin utdelning.",
-   "s": "Utdelningen om 0,39 dollar per aktie betalades ut som planerat den 25 november, enligt Equinors eget pressmeddelande. Inga avvikelser från tidigare besked.",
-   "tickers": [
-    "EQNR"
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "key": "2026-11-25|equinor betalar ut sin kvart",
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Equinor betalar ut sin kvartalsutdelning.",
-   "s": "Utdelningen om 0,39 dollar per aktie betalades ut som planerat den 25 november, enligt Equinors eget pressmeddelande. Inga avvikelser från tidigare besked.",
-   "tickers": [
-    "EQNR"
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "key": "2026-11-25|sandvik håller kapitalmarkna",
-   "iso": "2026-11-25",
-   "d": "24–25 nov",
-   "t": "Sandvik håller kapitalmarknadsdag i Tammerfors, Finland.",
-   "s": "Sandvik bekräftade sina befintliga finansiella mål för strategiperioden 2025–2030 vid mötet, utan nya mål. SB1 Markets hade höjt sin riktkurs till 450 kronor inför mötet, men aktien föll ändå i linje med den breda verkstadsnedgången.",
-   "tickers": [
-    "SAND"
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "key": "2026-11-25|sista dag för handel i skf m",
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Sista dag för handel i SKF med rätt till Vertevo-aktier.",
-   "s": "SKF handlades sista dagen med rätt till Vertevo-aktier den 25 november som planerat. Avstämningsdagen för Vertevo-aktierna fastställdes till 27 november inför noteringen på Nasdaq Stockholm 1 december.",
-   "tickers": [
-    "SKF-B"
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "key": "2026-11-29|k5",
-   "iso": "2026-11-29",
-   "d": "29 nov",
-   "t": "OPEC+-gruppens fullständiga ministermöte.",
-   "s": "Mötet slutade enligt flera källor utan ett fastställt 2027-ramverk för produktionskvoter, sedan Irak ifrågasatt sin tilldelade produktionskapacitet. Beslutet sköts upp till ett nytt möte i juni 2027, med en oberoende kapacitetsgranskning klar tidigast i slutet av mars 2027 (enligt Rigzone och Proactive Investors, 29–30 november). Oljepriset har fallit kraftigt i november i spåren av osäkerheten.",
-   "tickers": [],
-   "added": "2026-12-01"
-  },
-  {
-   "key": "2026-11-30|msci utesluter strategy ur s",
-   "iso": "2026-11-30",
-   "d": "30 nov",
-   "t": "MSCI utesluter Strategy ur sina globala index.",
-   "s": "MSCI bekräftade att Strategy (MicroStrategy) plockas bort från MSCI World, ACWI och USA-indexen efter börsstängning 30 november, sedan bolaget klassats enligt ett nytt regelverk för icke-operativa bolag. Indexfonder väntas sälja omkring 13 miljoner aktier, ungefär 3 procent av utestående aktier, enligt Cointelegraph och Bitcoin Magazine.",
-   "tickers": [],
-   "added": "2026-12-02"
-  },
-  {
-   "key": "2026-11-30|strategy microstrategy utesl",
-   "iso": "2026-11-30",
-   "d": "30 nov",
-   "t": "Strategy (MicroStrategy) utesluts ur MSCI:s globala aktieindex efter börsstängning.",
-   "s": "MSCI bekräftade att Strategy (MicroStrategy) plockas bort från MSCI World, ACWI och USA-indexen efter börsstängning 30 november, sedan bolaget klassats enligt ett nytt regelverk för icke-operativa bolag. Indexfonder väntas sälja omkring 13 miljoner aktier, ungefär 3 procent av utestående aktier, enligt Cointelegraph och Bitcoin Magazine.",
-   "tickers": [],
-   "added": "2026-12-02"
-  },
-  {
-   "key": "2026-12-01|marvell väntas rapportera si",
+   "key": "2026-12-01|skf vertevo särnoteras på na",
    "iso": "2026-12-01",
    "d": "1 dec",
-   "t": "Marvell väntas rapportera sitt kvartal.",
-   "s": "Marvell rapporterade enligt bolagets egen rapport 1 december rekordintäkter på 3,155 miljarder dollar, en ökning med 52 procent mot året innan, och höjde sin guidning för fjärde kvartalet till omkring 3,90 miljarder dollar. Aktien steg drygt 6 procent dagen efter.",
-   "tickers": [
-    "MRVL"
-   ],
-   "added": "2026-12-02"
+   "t": "SKF Vertevo särnoteras på Nasdaq Stockholm.",
+   "s": "Vertevo inledde handel på Nasdaq Stockholm den 1 december till omkring 60 kronor per aktie, motsvarande ett börsvärde på cirka 5,1 miljarder kronor, enligt Privata Affärer. SKF-aktien föll omkring 1,3–2 procent vid avskiljningen, mindre än analytikernas uppskattade värde på 17,50–19 kronor per aktie (EFN, Placera).",
+   "tickers": [],
+   "added": "2026-12-03"
+  },
+  {
+   "key": "2026-12-01|skf vertevo noteras på nasda",
+   "iso": "2026-12-01",
+   "d": "1 dec",
+   "t": "SKF Vertevo noteras på Nasdaq Stockholm.",
+   "s": "Vertevo inledde handel på Nasdaq Stockholm den 1 december till omkring 60 kronor per aktie, motsvarande ett börsvärde på cirka 5,1 miljarder kronor, enligt Privata Affärer. SKF-aktien föll omkring 1,3–2 procent vid avskiljningen, mindre än analytikernas uppskattade värde på 17,50–19 kronor per aktie (EFN, Placera).",
+   "tickers": [],
+   "added": "2026-12-03"
+  },
+  {
+   "key": "2026-12-01|skf s avknoppning vertevo no",
+   "iso": "2026-12-01",
+   "d": "1 dec",
+   "t": "SKF:s avknoppning Vertevo noteras separat på Nasdaq Stockholm.",
+   "s": "Vertevo inledde handel på Nasdaq Stockholm den 1 december till omkring 60 kronor per aktie, motsvarande ett börsvärde på cirka 5,1 miljarder kronor, enligt Privata Affärer. SKF-aktien föll omkring 1,3–2 procent vid avskiljningen, mindre än analytikernas uppskattade värde på 17,50–19 kronor per aktie (EFN, Placera).",
+   "tickers": [],
+   "added": "2026-12-03"
   }
  ]
 }

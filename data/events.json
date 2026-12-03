@@ -1,26 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-18",
-   "d": "18 nov",
-   "t": "Alfa Lavals kapitalmarknadsdag, med fokus på bland annat datacenterrelaterade affärer.",
-   "tickers": [
-    "ALFA"
-   ]
-  },
-  {
-   "iso": "2026-11-18",
-   "d": "18 nov",
-   "t": "Target rapporterar kvartalsresultat.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-18",
-   "d": "18 nov",
-   "t": "Target rapporterar.",
-   "tickers": []
-  },
-  {
    "iso": "2026-11-19",
    "d": "19 nov",
    "t": "Yubico håller kapitalmarknadsdag.",
