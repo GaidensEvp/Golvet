@@ -1,30 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-19",
-   "d": "19 nov",
-   "t": "Yubico håller kapitalmarknadsdag.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-19",
-   "d": "18–19 nov",
-   "t": "Target och Walmart rapporterar kvartalssiffror.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-19",
-   "d": "19 nov",
-   "t": "Walmart rapporterar kvartalsresultat under sin nya vd.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-19",
-   "d": "19 nov",
-   "t": "Walmart rapporterar.",
-   "tickers": []
-  },
-  {
    "iso": "2026-11-20",
    "d": "20 nov",
    "t": "Equinor meddelar utdelningsbeloppet i lokal valuta.",
@@ -313,6 +289,14 @@
    "tickers": []
   },
   {
+   "iso": "2026-12-10",
+   "d": "10 dec",
+   "t": "En möjlig uppföljande senatsutfrågning om Nvidias exportkontroller (enligt en ännu obekräftad uppgift).",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
    "iso": "2026-12-11",
    "d": "11 dec",
    "t": "Den amerikanska tillfälliga budgetlagen löper ut.",
@@ -342,6 +326,14 @@
    "d": "18 dec",
    "t": "Bank of Japans räntebesked.",
    "tickers": []
+  },
+  {
+   "iso": "2027-01-28",
+   "d": "28 jan",
+   "t": "H&M rapporterar helåret.",
+   "tickers": [
+    "HM-B"
+   ]
   }
  ]
 }

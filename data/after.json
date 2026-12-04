@@ -26,6 +26,61 @@
    "s": "Vertevo inledde handel på Nasdaq Stockholm den 1 december till omkring 60 kronor per aktie, motsvarande ett börsvärde på cirka 5,1 miljarder kronor, enligt Privata Affärer. SKF-aktien föll omkring 1,3–2 procent vid avskiljningen, mindre än analytikernas uppskattade värde på 17,50–19 kronor per aktie (EFN, Placera).",
    "tickers": [],
    "added": "2026-12-03"
+  },
+  {
+   "key": "2026-12-02|nvidias chefsjurist tim tete",
+   "iso": "2026-12-02",
+   "d": "2 dec",
+   "t": "Nvidias chefsjurist Tim Teter hörs av kongressen.",
+   "s": "Utfrågningen ägde rum som planerat: Nvidias chefsjurist Tim Teter och vd Jensen Huang hördes i slutna utfrågningar inför tre representanthuskommittéer den 1-2 december, enligt Fortune (1/12). Huang uppgav efteråt att bolaget inte brutit mot amerikanska exportlagar.",
+   "tickers": [
+    "NVDA"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-03|nvidias tidigare vd väntas h",
+   "iso": "2026-12-03",
+   "d": "1-3 dec",
+   "t": "Nvidias tidigare vd väntas höras av den amerikanska kongressen.",
+   "s": "Jensen Huang hördes som väntat: slutna utfrågningar i tre representanthuskommittéer den 1-2 december följdes av ett offentligt vittnesmål inför senatens bankutskott den 3 december, enligt Fortune och RealClearPolitics. Huang nekade till att Nvidia brutit mot exportreglerna.",
+   "tickers": [
+    "NVDA"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-03|nvidias förra vd och chefsju",
+   "iso": "2026-12-03",
+   "d": "1–3 dec",
+   "t": "Nvidias förra vd och chefsjurist väntas höras av den amerikanska kongressen.",
+   "s": "Båda hördes enligt plan: slutna husutfrågningar den 1-2 december följdes av Jensen Huangs offentliga vittnesmål inför senatens bankutskott den 3 december, enligt Fortune och RealClearPolitics. Han nekade till exportlagsbrott.",
+   "tickers": [
+    "NVDA"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-03|senatens bankutskott har beg",
+   "iso": "2026-12-03",
+   "d": "3 dec",
+   "t": "Senatens bankutskott har begärt en offentlig utfrågning av Jensen Huang.",
+   "s": "Utfrågningen hölls som planerat den 3 december, med Jensen Huang som enda vittne. Han vittnade offentligt inför senatens bankutskott och nekade till att Nvidia brutit mot amerikanska exportregler för avancerade processorer till Kina, enligt RealClearPolitics (3/12).",
+   "tickers": [
+    "NVDA"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-03|senatens bankutskott har enl",
+   "iso": "2026-12-03",
+   "d": "3 dec",
+   "t": "Senatens bankutskott har enligt uppgift begärt en offentlig utfrågning av Nvidias förra vd Jensen Huang (datum omtvistat i källorna).",
+   "s": "Datumet stämde: utfrågningen hölls den 3 december och sändes offentligt av senatens bankutskott, med Jensen Huang som vittne. Han nekade till exportlagsbrott, enligt RealClearPolitics och Fortune.",
+   "tickers": [
+    "NVDA"
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

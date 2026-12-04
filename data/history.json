@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-08",
-   "t": [
-    "MRVL",
-    "NVDA",
-    "ORCL",
-    "AMZN",
-    "JPM",
-    "BOL",
-    "VOLCAR-B",
-    "INVE-B",
-    "MU",
-    "TSM"
-   ]
-  },
-  {
    "d": "2026-10-09",
    "t": [
     "MU",
@@ -639,6 +624,21 @@
     "AKRBP",
     "NVDA",
     "U"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "t": [
+    "VOLCAR-B",
+    "HM-B",
+    "AXFO",
+    "SEB-A",
+    "BOL",
+    "EQNR",
+    "AKRBP",
+    "NVDA",
+    "SAAB-B",
+    "RHM"
    ]
   }
  ]
