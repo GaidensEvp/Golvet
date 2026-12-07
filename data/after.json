@@ -81,6 +81,42 @@
     "NVDA"
    ],
    "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-04|usa s nya tilläggstull på po",
+   "iso": "2026-12-04",
+   "d": "4 dec",
+   "t": "USA:s nya tilläggstull på polysilikon och solceller träder i kraft.",
+   "s": "Tullarna trädde i kraft den 4 december som planerat: 15 procent på nedströmsprodukter som wafers, celler och moduler, plus minimiimportpriser genom hela kedjan, enligt handelsjurister (Sheppard Mullin m.fl.). Priset på importerade solmoduler i USA hade redan stigit mer än 40 procent sedan tullarna först aviserades.",
+   "tickers": [],
+   "added": "2026-12-07"
+  },
+  {
+   "key": "2026-12-04|usa s tilläggstull på polysi",
+   "iso": "2026-12-04",
+   "d": "4 dec",
+   "t": "USA:s tilläggstull på polysilikon och solceller träder i kraft.",
+   "s": "Samma tullpaket som ovan: Section 232-tullarna på 15 procent samt minimiimportpriser trädde i kraft den 4 december enligt plan, utan uppskov.",
+   "tickers": [],
+   "added": "2026-12-07"
+  },
+  {
+   "key": "2026-12-04|k7",
+   "iso": "2026-12-04",
+   "d": "4 dec",
+   "t": "USA:s arbetsmarknadsrapport för november publiceras.",
+   "s": "Rapporten visade att amerikanska arbetsgivare oväntat minskade antalet jobb med 6 000 i november, långt under analytikernas väntade ökning på cirka 90 000, enligt Fox Business och Stockanalysis (4/12). Arbetslösheten föll samtidigt till 4,0 procent från 4,1 procent, delvis drivet av att fler lämnade arbetskraften.",
+   "tickers": [],
+   "added": "2026-12-07"
+  },
+  {
+   "key": "2026-12-04|amerikansk novemberjobbsrapp",
+   "iso": "2026-12-04",
+   "d": "4 dec",
+   "t": "Amerikansk novemberjobbsrapport.",
+   "s": "Samma rapport som ovan: sysselsättningen föll med 6 000 i november mot väntade plus 90 000, medan arbetslösheten föll till 4,0 procent (4/12).",
+   "tickers": [],
+   "added": "2026-12-07"
   }
  ]
 }

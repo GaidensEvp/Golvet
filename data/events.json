@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-20",
-   "d": "20 nov",
-   "t": "Equinor meddelar utdelningsbeloppet i lokal valuta.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
    "iso": "2026-11-23",
    "d": "23 nov",
    "t": "Bolidens extra bolagsstämma om Nexa Resources-förvärvet.",
@@ -294,6 +286,14 @@
    "t": "En möjlig uppföljande senatsutfrågning om Nvidias exportkontroller (enligt en ännu obekräftad uppgift).",
    "tickers": [
     "NVDA"
+   ]
+  },
+  {
+   "iso": "2026-12-10",
+   "d": "10 dec",
+   "t": "Amerikanska banktillsynsmyndigheter möts om nya kapitalregler (Basel) för storbanker.",
+   "tickers": [
+    "SWED-A"
    ]
   },
   {

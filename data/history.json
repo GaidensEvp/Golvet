@@ -1,24 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-09",
-   "t": [
-    "MU",
-    "TSM",
-    "ORCL",
-    "AMZN",
-    "JPM",
-    "BOL",
-    "VOLCAR-B",
-    "ABB",
-    "HM-B",
-    "TELIA",
-    "SHOP",
-    "U",
-    "SHOT"
-   ]
-  },
-  {
    "d": "2026-10-12",
    "t": [
     "ORCL",
@@ -639,6 +621,21 @@
     "NVDA",
     "SAAB-B",
     "RHM"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "t": [
+    "NVDA",
+    "MRVL",
+    "U",
+    "SHOP",
+    "BOL",
+    "SWED-A",
+    "VOLCAR-B",
+    "EQNR",
+    "AKRBP",
+    "CYNCA"
    ]
   }
  ]
