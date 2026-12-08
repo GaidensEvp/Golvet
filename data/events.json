@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-20",
-   "d": "20 nov",
-   "t": "Equinor meddelar utdelningsbeloppet i lokal valuta.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
-   "iso": "2026-11-23",
-   "d": "23 nov",
-   "t": "Bolidens extra bolagsstämma om Nexa Resources-förvärvet.",
-   "tickers": []
-  },
-  {
    "iso": "2026-11-24",
    "d": "24 nov",
    "t": "Best Buy rapporterar kvartalssiffror.",
@@ -297,6 +283,14 @@
    ]
   },
   {
+   "iso": "2026-12-10",
+   "d": "9–10 dec",
+   "t": "Den amerikanska centralbanken lämnar räntebesked, och dess styrelse röstar samma dag om nya kapitalregler för storbanker.",
+   "tickers": [
+    "SEB-A"
+   ]
+  },
+  {
    "iso": "2026-12-11",
    "d": "11 dec",
    "t": "Den amerikanska tillfälliga budgetlagen löper ut.",
@@ -326,6 +320,29 @@
    "d": "18 dec",
    "t": "Bank of Japans räntebesked.",
    "tickers": []
+  },
+  {
+   "iso": "2026-12-18",
+   "d": "17–18 dec",
+   "t": "Japans centralbank väntas höja räntan till 1,50 procent.",
+   "tickers": []
+  },
+  {
+   "iso": "2026-12-19",
+   "d": "19 dec",
+   "t": "Amerikanska läkemedelsmyndigheten väntas besluta om Hansa Biopharmas njurtransplantationsläkemedel imlifidase.",
+   "tickers": [
+    "HNSA"
+   ]
+  },
+  {
+   "iso": "2026-12-31",
+   "d": "31 dec",
+   "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
+   "tickers": [
+    "SEB-A",
+    "ERIC-B"
+   ]
   },
   {
    "iso": "2027-01-28",
