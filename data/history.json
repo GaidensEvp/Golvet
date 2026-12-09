@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-12",
-   "t": [
-    "ORCL",
-    "MRVL",
-    "ANTO",
-    "BHP",
-    "SHB-A",
-    "NDA-SE",
-    "JPM",
-    "SKF-B",
-    "ATCO-A",
-    "SHOP"
-   ]
-  },
-  {
    "d": "2026-10-13",
    "t": [
     "BHP",
@@ -636,6 +621,21 @@
     "HNSA",
     "ACHR",
     "DG"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "t": [
+    "NVDA",
+    "AMD",
+    "TSLA",
+    "SKF-B",
+    "BOL",
+    "OVZON",
+    "SEB-A",
+    "HNSA",
+    "VOLCAR-B",
+    "ESSITY-B"
    ]
   }
  ]

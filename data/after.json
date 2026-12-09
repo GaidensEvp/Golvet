@@ -81,6 +81,15 @@
     "NVDA"
    ],
    "added": "2026-12-04"
+  },
+  {
+   "key": "2026-12-08|acceptfristen för vusions bu",
+   "iso": "2026-12-08",
+   "d": "8 dec",
+   "t": "Acceptfristen för Vusions bud på Pricer inleds.",
+   "s": "Acceptperioden inleddes enligt tidtabellen den 8 december och löper till 5 januari 2027. Enligt Marketscreener var erbjudandet, värt 6,00 kronor per aktie, fortsatt villkorat av att Vusion når över 90 procent av aktierna samt myndighetsgodkännanden, så sent som 4 december.",
+   "tickers": [],
+   "added": "2026-12-09"
   }
  ]
 }

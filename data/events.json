@@ -1,12 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-24",
-   "d": "24 nov",
-   "t": "Best Buy rapporterar kvartalssiffror.",
-   "tickers": []
-  },
-  {
    "iso": "2026-11-25",
    "d": "25 nov",
    "t": "Equinor betalar ut sin utdelning.",
