@@ -1,38 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Equinor betalar ut sin utdelning.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Equinor betalar ut sin kvartalsutdelning.",
-   "tickers": [
-    "EQNR"
-   ]
-  },
-  {
-   "iso": "2026-11-25",
-   "d": "24–25 nov",
-   "t": "Sandvik håller kapitalmarknadsdag i Tammerfors, Finland.",
-   "tickers": [
-    "SAND"
-   ]
-  },
-  {
-   "iso": "2026-11-25",
-   "d": "25 nov",
-   "t": "Sista dag för handel i SKF med rätt till Vertevo-aktier.",
-   "tickers": [
-    "SKF-B"
-   ]
-  },
-  {
    "iso": "2026-11-26",
    "d": "26 nov",
    "t": "Sista dag med rätt till SKF Vertevo-aktier.",
@@ -285,6 +253,14 @@
    ]
   },
   {
+   "iso": "2026-12-10",
+   "d": "9–10 dec",
+   "t": "Fed-besked (FOMC) och en omröstning om nya kapitalregler för storbanker (Basel).",
+   "tickers": [
+    "SEB-A"
+   ]
+  },
+  {
    "iso": "2026-12-11",
    "d": "11 dec",
    "t": "Den amerikanska tillfälliga budgetlagen löper ut.",
@@ -325,6 +301,14 @@
    "iso": "2026-12-19",
    "d": "19 dec",
    "t": "Amerikanska läkemedelsmyndigheten väntas besluta om Hansa Biopharmas njurtransplantationsläkemedel imlifidase.",
+   "tickers": [
+    "HNSA"
+   ]
+  },
+  {
+   "iso": "2026-12-19",
+   "d": "19 dec",
+   "t": "Amerikanskt FDA-besked om Hansa Biopharmas läkemedel imlifidase.",
    "tickers": [
     "HNSA"
    ]

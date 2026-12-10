@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-13",
-   "t": [
-    "BHP",
-    "ANTO",
-    "JPM",
-    "WFC",
-    "C",
-    "SSAB-B",
-    "TSM",
-    "MRVL",
-    "NVDA",
-    "SHOP"
-   ]
-  },
-  {
    "d": "2026-10-14",
    "t": [
     "GS",
@@ -636,6 +621,23 @@
     "HNSA",
     "VOLCAR-B",
     "ESSITY-B"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "t": [
+    "TSLA",
+    "ORCL",
+    "NVDA",
+    "AMD",
+    "SAAB-B",
+    "SEB-A",
+    "SAND",
+    "MAERSK-B",
+    "ERIC-B",
+    "BOL",
+    "SKF-B",
+    "HNSA"
    ]
   }
  ]
