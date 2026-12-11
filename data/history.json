@@ -1,22 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-14",
-   "t": [
-    "GS",
-    "JPM",
-    "C",
-    "BHP",
-    "ANTO",
-    "FCX",
-    "TSM",
-    "ASML",
-    "HEXA-B",
-    "VOLCAR-B",
-    "NDA-SE"
-   ]
-  },
-  {
    "d": "2026-10-15",
    "t": [
     "ERIC-B",
@@ -638,6 +622,24 @@
     "BOL",
     "SKF-B",
     "HNSA"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "t": [
+    "AMD",
+    "NVDA",
+    "MRVL",
+    "ORCL",
+    "JPM",
+    "SHOP",
+    "U",
+    "TSLA",
+    "SAAB-B",
+    "VOLV-B",
+    "BOL",
+    "HM-B",
+    "INVE-B"
    ]
   }
  ]

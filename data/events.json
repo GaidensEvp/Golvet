@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-11-26",
-   "d": "26 nov",
-   "t": "Sista dag med rätt till SKF Vertevo-aktier.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-11-26",
-   "d": "26 nov",
-   "t": "SKF handlas utan rätt till aktier i avknoppningen Vertevo.",
-   "tickers": [
-    "SKF-B"
-   ]
-  },
-  {
    "iso": "2026-11-27",
    "d": "27 nov",
    "t": "EU:s beslutsdeadline för Deutsche Börses uppköp av Allfunds.",
@@ -270,6 +256,14 @@
    ]
   },
   {
+   "iso": "2026-12-14",
+   "d": "14 dec",
+   "t": "Oracle väntas rapportera sitt andra kvartal för räkenskapsåret 2027.",
+   "tickers": [
+    "ORCL"
+   ]
+  },
+  {
    "iso": "2026-12-16",
    "d": "16 dec",
    "t": "Riksbankens nästa penningpolitiska rapport.",
@@ -314,12 +308,30 @@
    ]
   },
   {
+   "iso": "2026-12-23",
+   "d": "22–23 dec",
+   "t": "Ytterligare två amerikanska FDA-beslut inom hälsovårdssektorn.",
+   "tickers": []
+  },
+  {
    "iso": "2026-12-31",
    "d": "31 dec",
    "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
    "tickers": [
     "SEB-A",
     "ERIC-B"
+   ]
+  },
+  {
+   "iso": "2027-01-27",
+   "d": "27 jan",
+   "t": "Federal Reserve har sitt första räntemöte för 2027.",
+   "tickers": [
+    "AMD",
+    "NVDA",
+    "MRVL",
+    "ORCL",
+    "JPM"
    ]
   },
   {
