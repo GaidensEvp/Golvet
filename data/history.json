@@ -1,22 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-15",
-   "t": [
-    "ERIC-B",
-    "NDA-SE",
-    "KINV-B",
-    "AQ",
-    "LUMI",
-    "ALVO",
-    "TSM",
-    "BHP",
-    "ANTO",
-    "PRY",
-    "NKT"
-   ]
-  },
-  {
    "d": "2026-10-16",
    "t": [
     "TSM",
@@ -640,6 +624,23 @@
     "BOL",
     "HM-B",
     "INVE-B"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "t": [
+    "BOL",
+    "SINCH",
+    "TELIA",
+    "NEM",
+    "TSM",
+    "NVDA",
+    "U",
+    "HUM",
+    "UNH",
+    "VTR",
+    "WELL",
+    "SBB-B"
    ]
   }
  ]
