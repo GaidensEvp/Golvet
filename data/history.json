@@ -1,24 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-16",
-   "t": [
-    "TSM",
-    "GS",
-    "WFC",
-    "JPM",
-    "ANTO",
-    "BOL",
-    "VOLCAR-B",
-    "INVE-B",
-    "FCX",
-    "ASML",
-    "MU",
-    "RWE",
-    "LUMI"
-   ]
-  },
-  {
    "d": "2026-10-19",
    "t": [
     "CRWV",
@@ -641,6 +623,22 @@
     "VTR",
     "WELL",
     "SBB-B"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "t": [
+    "NVDA",
+    "TSM",
+    "MRVL",
+    "HUM",
+    "BOL",
+    "SINCH",
+    "ATCO-A",
+    "HM-B",
+    "SEB-A",
+    "WMT",
+    "COST"
    ]
   }
  ]
