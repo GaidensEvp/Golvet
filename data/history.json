@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-19",
-   "t": [
-    "CRWV",
-    "ORCL",
-    "AMD",
-    "MU",
-    "ANTO",
-    "BHP",
-    "LUMI",
-    "EQNR",
-    "STNG",
-    "NDA-SE",
-    "SHB-A",
-    "TEL2-B"
-   ]
-  },
-  {
    "d": "2026-10-20",
    "t": [
     "ABB",
@@ -639,6 +622,23 @@
     "SEB-A",
     "WMT",
     "COST"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "t": [
+    "NVDA",
+    "TSM",
+    "MRVL",
+    "HUM",
+    "ATCO-A",
+    "SEB-A",
+    "VOLV-B",
+    "ALFA",
+    "ASSA-B",
+    "ERIC-B",
+    "BAC",
+    "MRNA"
    ]
   }
  ]
