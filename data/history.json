@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-20",
-   "t": [
-    "ABB",
-    "TEL2-B",
-    "NFLX",
-    "RHM",
-    "VOW3",
-    "CRWV",
-    "ORCL",
-    "NVO",
-    "JPM",
-    "FCX"
-   ]
-  },
-  {
    "d": "2026-10-21",
    "t": [
     "ABB",
@@ -638,6 +623,21 @@
     "ASSA-B",
     "ERIC-B",
     "BAC",
+    "MRNA"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "t": [
+    "NVDA",
+    "MRVL",
+    "TSM",
+    "MU",
+    "PFE",
+    "SECARE",
+    "HNSA",
+    "EVO",
+    "SAAB-B",
     "MRNA"
    ]
   }

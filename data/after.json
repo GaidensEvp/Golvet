@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "key": "2026-12-03|nvidias tidigare vd väntas h",
-   "iso": "2026-12-03",
-   "d": "1-3 dec",
-   "t": "Nvidias tidigare vd väntas höras av den amerikanska kongressen.",
-   "s": "Jensen Huang hördes som väntat: slutna utfrågningar i tre representanthuskommittéer den 1-2 december följdes av ett offentligt vittnesmål inför senatens bankutskott den 3 december, enligt Fortune och RealClearPolitics. Huang nekade till att Nvidia brutit mot exportreglerna.",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "key": "2026-12-03|nvidias förra vd och chefsju",
-   "iso": "2026-12-03",
-   "d": "1–3 dec",
-   "t": "Nvidias förra vd och chefsjurist väntas höras av den amerikanska kongressen.",
-   "s": "Båda hördes enligt plan: slutna husutfrågningar den 1-2 december följdes av Jensen Huangs offentliga vittnesmål inför senatens bankutskott den 3 december, enligt Fortune och RealClearPolitics. Han nekade till exportlagsbrott.",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "key": "2026-12-03|senatens bankutskott har beg",
-   "iso": "2026-12-03",
-   "d": "3 dec",
-   "t": "Senatens bankutskott har begärt en offentlig utfrågning av Jensen Huang.",
-   "s": "Utfrågningen hölls som planerat den 3 december, med Jensen Huang som enda vittne. Han vittnade offentligt inför senatens bankutskott och nekade till att Nvidia brutit mot amerikanska exportregler för avancerade processorer till Kina, enligt RealClearPolitics (3/12).",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "key": "2026-12-03|senatens bankutskott har enl",
-   "iso": "2026-12-03",
-   "d": "3 dec",
-   "t": "Senatens bankutskott har enligt uppgift begärt en offentlig utfrågning av Nvidias förra vd Jensen Huang (datum omtvistat i källorna).",
-   "s": "Datumet stämde: utfrågningen hölls den 3 december och sändes offentligt av senatens bankutskott, med Jensen Huang som vittne. Han nekade till exportlagsbrott, enligt RealClearPolitics och Fortune.",
-   "tickers": [
-    "NVDA"
-   ],
-   "added": "2026-12-04"
-  },
-  {
    "key": "2026-12-08|acceptfristen för vusions bu",
    "iso": "2026-12-08",
    "d": "8 dec",
@@ -124,6 +80,19 @@
    "s": "Oracle rapporterade den 14 december: omsättningen steg 38 procent till 22,1 miljarder dollar och vinsten per aktie blev 2,04 dollar, över analytikernas förväntan på 1,89 dollar. Molnintäkterna ökade 80 procent, med molninfrastrukturen OCI upp 146 procent, enligt CNBC och Yahoo Finance (14/12). Aktien steg cirka 3 procent i efterhandel.",
    "tickers": [],
    "added": "2026-12-15"
+  },
+  {
+   "key": "2026-12-17|micron rapporterar kvartalss",
+   "iso": "2026-12-17",
+   "d": "17 dec",
+   "t": "Micron rapporterar kvartalssiffror efter börsstängning i USA.",
+   "s": "Micron redovisade enligt bolagets egen rapport en omsättning på 63,61 miljarder dollar och ett justerat resultat per aktie på 39,93 dollar för sitt första kvartal räkenskapsåret 2027, båda över analytikernas förväntningar, och uppgav att man redan kontrakterat det mesta av sin HBM-minneskapacitet för hela 2027 till höjda priser.",
+   "tickers": [
+    "NVDA",
+    "TSM",
+    "MRVL"
+   ],
+   "added": "2026-12-18"
   }
  ]
 }
