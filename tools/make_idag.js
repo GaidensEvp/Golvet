@@ -4,6 +4,10 @@ Bygger Golvets öppna förstasida (ny layout) från B-artefaktens HTML plus agen
 
 Användning:
   node tools/make_idag.js --b <golvet_b.html> --repo <REPO> [--idag <idag.json>] [--strict | --allow-missing] [--date ÅÅÅÅ-MM-DD]
+  node tools/make_idag.js --blocked --repo <REPO> [--date ÅÅÅÅ-MM-DD]   (bolag som inte får väljas idag)
+
+Rotationsspärr: ett bolag får vara med högst 3 av 5 körningar. Har ett spärrat bolag ändå tagits med
+plockas det bort från den öppna sidan (undantag: läsarönskemål, eller om färre än 5 bolag blir kvar).
 
   --strict         avbryt (exit 2) utan att skriva något om idag.json saknas eller är ofullständig
   --allow-missing  bygg ändå med automatiska reservlösningar (för test)
@@ -19,7 +23,7 @@ for (let i = 0; i < args.length; i++) {
   if (args[i].indexOf('--') === 0) { const k = args[i].slice(2); opt[k] = (args[i + 1] && args[i + 1].indexOf('--') !== 0) ? args[++i] : true; }
 }
 function fail(msg, code) { console.error('FEL: ' + msg); process.exit(code || 1); }
-if ((!opt.b && !opt.pending) || !opt.repo) fail('Användning: node tools/make_idag.js --b <golvet_b.html> --repo <REPO> [--idag idag.json] [--strict|--allow-missing]');
+if ((!opt.b && !opt.pending && !opt.blocked) || !opt.repo) fail('Användning: node tools/make_idag.js --b <golvet_b.html> --repo <REPO> [--idag idag.json] [--strict|--allow-missing]');
 
 const decode = s => String(s == null ? '' : s).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const txt = s => decode(String(s == null ? '' : s).replace(/<\/?(?:b|i|em|strong|span|br|p|a|small|sup|sub|div|h[1-6]|li|ul)(?:\s[^>]*)?\/?>/gi, '')).replace(/\s+/g, ' ').trim();
@@ -61,6 +65,21 @@ const addDays = (iso, n) => new Date(Date.parse(iso + 'T12:00:00Z') + n * 864000
 const daysBetween = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 86400000);
 const readJson = (p, dflt) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return dflt; } };
 
+/* rotationsspärr: högst CAP av WINDOW körningar */
+const CAP = 3, WINDOW = 5, MIN_CARDS = 5;
+function blockedOn(days, d) {
+  const n = {};
+  (days || []).filter(x => x.d < d).sort((a, b) => b.d.localeCompare(a.d)).slice(0, WINDOW - 1)
+    .forEach(x => (x.t || []).forEach(t => { n[t] = (n[t] || 0) + 1; }));
+  return Object.keys(n).filter(t => n[t] >= CAP).sort((a, b) => n[b] - n[a] || a.localeCompare(b));
+}
+const histDays = () => readJson(path.join(opt.repo, 'data', 'history.json'), { days: [] }).days || [];
+if (opt.blocked) {
+  const bd = (typeof opt.date === 'string' && opt.date) || new Date().toISOString().slice(0, 10);
+  console.log(JSON.stringify(blockedOn(histDays(), bd)));
+  process.exit(0);
+}
+
 /* --pending: lista händelser som inträffat de senaste dagarna och saknar utfall (för agenterna) */
 if (opt.pending) {
   const pd = (typeof opt.date === 'string' && opt.date) || new Date().toISOString().slice(0, 10);
@@ -80,7 +99,7 @@ function evalArr(re, name) {
   if (!m) fail('hittar inte ' + name + ' i B-filen');
   try { return (new Function('return ' + m[1]))(); } catch (e) { fail('kunde inte tolka ' + name + ': ' + e.message); }
 }
-const candidates = evalArr(/var candidates = (\[[\s\S]*?\n  \]);/, 'candidates');
+let candidates = evalArr(/var candidates = (\[[\s\S]*?\n  \]);/, 'candidates');
 const radar = evalArr(/var trendRadar = (\[[\s\S]*?\n  \]);/, 'trendRadar');
 const feat = (B.match(/<section class="news-feature">([\s\S]*?)<\/section>/) || [, ''])[1];
 const leadB = txt((feat.match(/news-feature-headline">([\s\S]*?)<\/h2>/) || [, ''])[1]);
@@ -100,6 +119,20 @@ const dt = new Date(date + 'T12:00:00Z');
 const dateLabel = WD[dt.getUTCDay()].charAt(0).toUpperCase() + WD[dt.getUTCDay()].slice(1) + ' ' + dt.getUTCDate() + ' ' + MO[dt.getUTCMonth()] + ' ' + dt.getUTCFullYear();
 const dow = dt.getUTCDay();
 const dayLabel = (dow === 1 || dow === 0 || dow === 6) ? 'Fredagens handel' : 'Gårdagens handel';
+
+/* ---------- rotationsspärr ---------- */
+const blk = blockedOn(histDays(), date);
+let drop = candidates.filter(c => blk.indexOf(c.ticker) > -1 && !(c.wish && c.wish.by)).map(c => c.ticker);
+if (drop.length && candidates.length - drop.length < MIN_CARDS) { console.warn('WARN: rotationsspärren hoppas över, för få bolag skulle bli kvar (' + drop.join(', ') + ')'); drop = []; }
+if (drop.length) {
+  console.warn('SPÄRR: ' + drop.join(', ') + ' har redan varit med minst ' + CAP + ' av de ' + (WINDOW - 1) + ' senaste körningarna och visas inte idag');
+  candidates = candidates.filter(c => drop.indexOf(c.ticker) < 0);
+  if (idag) {
+    const keep = t => drop.indexOf(t) < 0;
+    if (Array.isArray(idag.groups)) idag.groups = idag.groups.map(g => Array.isArray(g.tickers) ? Object.assign({}, g, { tickers: g.tickers.filter(keep) }) : g).filter(g => !Array.isArray(g.tickers) || g.tickers.length);
+    [idag.calendar, idag.after].forEach(rows => (Array.isArray(rows) ? rows : []).forEach(e => { if (e && Array.isArray(e.tickers)) e.tickers = e.tickers.filter(keep); }));
+  }
+}
 
 /* ---------- validering ---------- */
 const errors = [], warns = [];
