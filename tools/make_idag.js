@@ -31,14 +31,14 @@ const esc = s => txt(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/
 const attr = s => esc(s).replace(/"/g, '&quot;');
 
 const GLOSS = [
-  [/\bfed\b|fomc/i, 'Fed är USA:s centralbank. På mötet bestäms styrräntan, som påverkar lånekostnader och hur aktier värderas över hela världen.'],
+  [/\bfed\b|fomc|federal reserve|amerikanska centralbanken/i, 'Fed är USA:s centralbank. På mötet bestäms styrräntan, som påverkar lånekostnader och hur aktier värderas över hela världen.'],
   [/\becb\b/i, 'ECB är eurozonens centralbank. Räntebeskedet påverkar bland annat europeiska banker och bolag med mycket lån.'],
   [/bank of japan|\bboj\b/i, 'Japans centralbank. Besked om räntan kan flytta valutan yen och internationella investerares pengar.'],
   [/riksbank/i, 'Sveriges centralbank. Räntan styr bolåne- och företagslån och slår särskilt mot banker och fastighetsbolag.'],
   [/bank of england|\bboe\b/i, 'Storbritanniens centralbank. Räntebeskedet påverkar pundet och brittiska banker.'],
   [/opec/i, 'Oljeproducerande länder som bestämmer hur mycket olja som pumpas upp. Det styr oljepriset och därmed energibolag och industrins kostnader.'],
   [/mellanårsval|mellanval|midterm/i, 'Val i USA halvvägs in i presidentperioden. Utfallet avgör vem som styr kongressen, vilket kan påverka skatter, tullar och regleringar.'],
-  [/arbetsmarknadsrapport|jobbrapport|nonfarm/i, 'Visar hur många jobb som tillkom i USA. Starka siffror kan göra att räntan hålls hög längre.'],
+  [/arbetsmarknadsrapport|jobbs?rapport|nonfarm/i, 'Visar hur många jobb som tillkom i USA. Starka siffror kan göra att räntan hålls hög längre.'],
   [/inflation|\bkpi\b/i, 'Visar hur snabbt priserna stiger. Det styr centralbankernas räntebeslut.'],
   [/kapitalmarknadsdag/i, 'Bolaget går igenom mål och strategi för investerare. Brukar ge besked om framtida ambitioner.'],
   [/rapporterar|delårsrapport|kvartalsrapport|niomånaders|bokslut/i, 'Bolaget redovisar hur det gått. Aktien rör sig ofta kraftigt om siffrorna avviker från förväntningarna.'],
@@ -64,6 +64,22 @@ function evKey(iso, t) {
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T12:00:00Z') + n * 86400000).toISOString().slice(0, 10);
 const daysBetween = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 86400000);
 const readJson = (p, dflt) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return dflt; } };
+/* n vardagar före iso */
+const weekdaysBack = (iso, n) => { let d = iso; while (n > 0) { d = addDays(d, -1); const w = new Date(d + 'T12:00:00Z').getUTCDay(); if (w > 0 && w < 6) n--; } return d; };
+/* samma händelse i olika ordalag: överlappande datum ('9 dec' och '9–10 dec') och antingen samma centralbank/statistik
+   eller minst två gemensamma särskiljande ord */
+const VANLIGA = /^(rappo|kvart|delår|siffr|lämna|ränte|beske|publi|börss|stäng|efter|vänta|bolag|möte|kapit|markn|hålle|beslu|nästa|enlig|uppgi|omrös|ameri)/;
+const nyckelord = t => new Set(txt(t).toLowerCase().split(/[^a-zåäöé0-9]+/).filter(w => w.length >= 3 && !/^(och|den|det|som|för|med|till|sin|sitt|har|ska|vid|från)$/.test(w)).map(w => w.slice(0, 5)).filter(w => !VANLIGA.test(w)));
+function sameEvent(a, b) {
+  const from = x => { const m = String(x.d).match(/(\d{1,2})\s*[–-]\s*(\d{1,2})\s/); return m && +m[2] > +m[1] ? addDays(x.iso, m[1] - m[2]) : x.iso; };
+  if (from(a) > b.iso || from(b) > a.iso) return false;
+  const ka = evKey('', a.t), kb = evKey('', b.t), ga = ka.indexOf('|k') === 0, gb = kb.indexOf('|k') === 0;
+  if (ga && gb) return ka === kb;
+  if (ka === kb) return true;
+  const A = nyckelord(a.t), B = nyckelord(b.t);
+  const n = [...A].filter(w => B.has(w)).length;
+  return n >= 2 && n / Math.min(A.size, B.size) >= 0.5;
+}
 
 /* rotationsspärr: högst CAP av WINDOW körningar */
 const CAP = 3, WINDOW = 5, MIN_CARDS = 5;
@@ -85,8 +101,8 @@ if (opt.pending) {
   const pd = (typeof opt.date === 'string' && opt.date) || new Date().toISOString().slice(0, 10);
   const ev = readJson(path.join(opt.repo, 'data', 'events.json'), { events: [] }).events || [];
   const af = readJson(path.join(opt.repo, 'data', 'after.json'), { items: [] }).items || [];
-  const done = {}; af.forEach(a => { done[a.key] = 1; });
-  const list = ev.filter(e => e.iso < pd && e.iso >= addDays(pd, -3) && !done[evKey(e.iso, e.t)]).map(e => ({ d: e.d, t: e.t, tickers: e.tickers || [] }));
+  const list = ev.filter(e => e.iso < pd && e.iso >= addDays(pd, -3) && !af.some(a => sameEvent(a, e)))
+    .filter((e, i, all) => all.findIndex(x => sameEvent(x, e)) === i).map(e => ({ d: e.d, t: e.t, tickers: e.tickers || [] }));
   console.log(JSON.stringify(list, null, 1));
   process.exit(0);
 }
@@ -477,7 +493,10 @@ const js = String.raw`
   let calRows = (idag && Array.isArray(idag.calendar) && idag.calendar.length) ? idag.calendar : [];
   if (!calRows.length && calB) calRows = calB.split(/,\s*(?=\d)/).map(s => { const m = s.match(/^(\d+(?:[–-]\d+)?\s+\S+)\s+(.*)$/); return m ? { d: m[1], t: m[2], tickers: [] } : null; }).filter(Boolean);
   const explain = e => { if (e.x) return txt(e.x); const hit = GLOSS.filter(g => g[0].test(e.t)).slice(0, 2).map(g => g[1]); return hit.join(' '); };
-  const calHtml = calRows.map(e => '<li><span class="cd">' + esc(e.d) + '</span><div><span>' + esc(e.t) + '</span>' + (explain(e) ? '<p class="cx">' + esc(explain(e)) + '</p>' : '') +
+  const inWindow = e => { const iso = isoFromD(e.d, date); if (iso) return iso >= date && iso <= addDays(date, 14); return !/^\s*(jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)/i.test(e.d); };
+  let calShown = calRows.filter(inWindow);
+  if (calShown.length < 3) calShown = calRows.filter(e => { const iso = isoFromD(e.d, date); return inWindow(e) || (iso && iso > date); }).slice(0, 3);
+  const calHtml = calShown.map(e => '<li><span class="cd">' + esc(e.d) + '</span><div><span>' + esc(e.t) + '</span>' + (explain(e) ? '<p class="cx">' + esc(explain(e)) + '</p>' : '') +
     ((e.tickers || []).filter(t => tickers.indexOf(t) > -1).length ? '<div class="berors"><span>Berörs:</span>' + e.tickers.filter(t => tickers.indexOf(t) > -1).map(t => '<a class="chip2" href="#c-' + attr(t) + '">' + nameOf(t) + '</a>').join('') + '</div>' : '') + '</div></li>').join('');
 
   /* sparade händelser och utfall */
@@ -496,9 +515,12 @@ const js = String.raw`
     afItems = afItems.filter(x => x.key !== key);
     afItems.push({ key, iso, d: txt(a.d), t: txt(a.t), s: txt(a.s), tickers: (a.tickers || []).filter(t => tickers.indexOf(t) > -1), added: date });
   });
-  const shownAfter = afItems.filter(a => { const age = daysBetween(a.iso, date); return age >= 1 && age <= 3; }).sort((a, b) => b.iso.localeCompare(a.iso));
+  /* bara de två senaste vardagarna, en rad per händelse (den senast skrivna), högst fyra */
+  const shownAfter = afItems.filter(a => a.iso < date && a.iso >= weekdaysBack(date, 2)).reverse()
+    .filter((a, i, all) => all.findIndex(x => sameEvent(x, a)) === i)
+    .sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 4);
   const berorsOf = tk => (tk || []).filter(t => tickers.indexOf(t) > -1).length ? '<div class="berors"><span>Berörs:</span>' + tk.filter(t => tickers.indexOf(t) > -1).map(t => '<a class="chip2" href="#c-' + attr(t) + '">' + nameOf(t) + '</a>').join('') + '</div>' : '';
-  const afterHtml = shownAfter.length ? '<section class="week"><h2>Det som hände</h2><p class="gsum">Utfallet av de senaste händelserna i kalendern. Visas i några dagar.</p><ul class="cal">' +
+  const afterHtml = shownAfter.length ? '<section class="week"><h2>Det som hände</h2><p class="gsum">Utfallet av de senaste händelserna i kalendern. Visas i två börsdagar.</p><ul class="cal">' +
     shownAfter.map(a => '<li><span class="cd">' + esc(a.d) + '</span><div><span>' + esc(a.t) + '</span><p class="cx out">' + esc(a.s) + '</p>' + berorsOf(a.tickers) + '</div></li>').join('') + '</ul></section>\n' : '';
 
   const wishHtml = (idag && idag.wish && idag.wish.by && idag.wish.q && idag.wish.a)
