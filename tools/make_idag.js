@@ -573,6 +573,8 @@ const js = String.raw`
   /* G-logotypen som första bokstav (tools/logo.js); går något fel publiceras sidan med vanlig text */
   let outHtml = html;
   try { outHtml = require('./logo.js').addLogo(outHtml, opt.repo); } catch (e) { console.warn('WARN: logotypen hoppades över: ' + e.message); }
+  /* lugna rörelser (tools/motion.js); går något fel publiceras sidan utan dem */
+  try { outHtml = require('./motion.js').addMotion(outHtml); } catch (e) { console.warn('WARN: rörelserna hoppades över: ' + e.message); }
   fs.writeFileSync(path.join(opt.repo, 'index.html'), outHtml, { encoding: 'utf8' });
   const days = (hist.days || []).filter(d => d.d !== date);
   days.push({ d: date, t: tickers });
