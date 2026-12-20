@@ -570,7 +570,10 @@ const js = String.raw`
   if (bad.length) fail('bygget underkänt: ' + bad.join(', '));
 
   fs.mkdirSync(path.dirname(histPath), { recursive: true });
-  fs.writeFileSync(path.join(opt.repo, 'index.html'), html, { encoding: 'utf8' });
+  /* G-logotypen som första bokstav (tools/logo.js); går något fel publiceras sidan med vanlig text */
+  let outHtml = html;
+  try { outHtml = require('./logo.js').addLogo(outHtml, opt.repo); } catch (e) { console.warn('WARN: logotypen hoppades över: ' + e.message); }
+  fs.writeFileSync(path.join(opt.repo, 'index.html'), outHtml, { encoding: 'utf8' });
   const days = (hist.days || []).filter(d => d.d !== date);
   days.push({ d: date, t: tickers });
   days.sort((a, b) => a.d.localeCompare(b.d));
