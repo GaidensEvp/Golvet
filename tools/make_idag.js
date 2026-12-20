@@ -544,7 +544,7 @@ const js = String.raw`
     '<title>Golvet</title><meta name="description" content="' + attr(desc) + '">' +
     '<link rel="canonical" href="https://golvet.gaidens.se/"><meta property="og:type" content="website"><meta property="og:site_name" content="Golvet">' +
     '<meta property="og:title" content="Golvet"><meta property="og:description" content="' + attr(desc) + '"><meta property="og:url" content="https://golvet.gaidens.se/"><meta property="og:locale" content="sv_SE">' +
-    '<meta name="twitter:card" content="summary"><link rel="icon" type="image/png" sizes="64x64" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">' +
+    '<meta name="twitter:card" content="summary"><link rel="icon" type="image/png" sizes="64x64" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#ECEADB"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13160E"><meta name="application-name" content="Golvet"><meta name="apple-mobile-web-app-title" content="Golvet">' +
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' +
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">' +
     '<style>' + css + readTool('onskemal.css') + cssOverride + '</style></head><body>\n<div class="page">\n' +
