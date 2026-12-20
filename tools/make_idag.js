@@ -17,6 +17,9 @@ Yahoo Finance; går det inte hoppas trendraderna över utan att bygget avbryts.
 Exit: 0 = ok, 1 = fel i indata/bygge, 2 = idag.json underkänd i --strict.
 */
 const fs = require('fs'), path = require('path'), https = require('https');
+/* Animationer (tools/motion.js) läggs på sist. Saknas filen byggs sidan som förut, utan rörelse. */
+let addMotion = h => h;
+try { addMotion = require(path.join(__dirname, 'motion.js')).addMotion; } catch (e) { console.warn('WARN: tools/motion.js saknas, sidan byggs utan animationer'); }
 
 const args = process.argv.slice(2), opt = {};
 for (let i = 0; i < args.length; i++) {
@@ -541,7 +544,7 @@ const js = String.raw`
   const footerHtml = '<b>Golvet</b>' + esc(footerRaw.replace(/^Golvet/, ''));
   const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E";
 
-  const html = '<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+  const html = addMotion('<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<title>Golvet</title><meta name="description" content="' + attr(desc) + '">' +
     '<link rel="canonical" href="https://golvet.gaidens.se/"><meta property="og:type" content="website"><meta property="og:site_name" content="Golvet">' +
     '<meta property="og:title" content="Golvet"><meta property="og:description" content="' + attr(desc) + '"><meta property="og:url" content="https://golvet.gaidens.se/"><meta property="og:locale" content="sv_SE">' +
@@ -560,7 +563,7 @@ const js = String.raw`
     groupHtml + '\n' + readTool('onskemal.html') + '\n' +
     '<details class="back"><summary>Så togs dagens läge fram</summary>' + radarHtml + '</details>\n' +
     '<footer><p>' + footerHtml + '</p><p class="more">Sidan hämtar typsnitt från Google Fonts och skickar önskemål via Formspree.' + (gcCode ? ' Besök räknas anonymt med GoatCounter, utan cookies.' : '') + ' Dina följda bolag sparas bara i din egen webbläsare.</p><p class="more"><a href="/klassisk/">Visa den utförliga versionen med alla skift</a></p></footer>\n</div>\n' +
-    '<script>' + js + '</script>\n' + readTool('onskemal.js') + '\n' + (gcCode ? '<script data-goatcounter="https://' + gcCode + '.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' : '') + '</body></html>\n';
+    '<script>' + js + '</script>\n' + readTool('onskemal.js') + '\n' + (gcCode ? '<script data-goatcounter="https://' + gcCode + '.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' : '') + '</body></html>\n');
 
   /* sista kontroller innan något skrivs */
   const bad = [];
