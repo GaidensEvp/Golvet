@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-21",
-   "t": [
-    "ABB",
-    "NFLX",
-    "BOL",
-    "SEB-A",
-    "RHM",
-    "SAAB-B",
-    "DHI",
-    "ORCL",
-    "MRVL",
-    "TGT",
-    "MAERSK-B",
-    "CRWV"
-   ]
-  },
-  {
    "d": "2026-10-22",
    "t": [
     "RHM",
@@ -639,6 +622,21 @@
     "EVO",
     "SAAB-B",
     "MRNA"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "t": [
+    "AVGO",
+    "GEV",
+    "UAL",
+    "TGT",
+    "SAAB-B",
+    "SINCH",
+    "AEM",
+    "NVS",
+    "GRAL",
+    "CAPR"
    ]
   }
  ]

@@ -1,33 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-04",
-   "d": "4 dec",
-   "t": "USA:s nya tilläggstull på polysilikon och solceller träder i kraft.",
-   "tickers": [
-    "ENPH",
-    "FSLR"
-   ]
-  },
-  {
-   "iso": "2026-12-04",
-   "d": "4 dec",
-   "t": "USA:s tilläggstull på polysilikon och solceller träder i kraft.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-04",
-   "d": "4 dec",
-   "t": "USA:s arbetsmarknadsrapport för november publiceras.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-04",
-   "d": "4 dec",
-   "t": "Amerikansk novemberjobbsrapport.",
-   "tickers": []
-  },
-  {
    "iso": "2026-12-07",
    "d": "7 dec",
    "t": "Acceptfristen för Telenor Sveriges bud på Bahnhof löper ut.",
@@ -238,12 +211,28 @@
    "tickers": []
   },
   {
+   "iso": "2026-12-26",
+   "d": "24–26 dec",
+   "t": "Ett omtvistat ryskt eldupphörsförslag i kriget i Ukraina.",
+   "tickers": [
+    "SAAB-B"
+   ]
+  },
+  {
    "iso": "2026-12-31",
    "d": "31 dec",
    "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
    "tickers": [
     "SEB-A",
     "ERIC-B"
+   ]
+  },
+  {
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Ytterligare ett föreslaget ryskt eldupphörsfönster kring nyår.",
+   "tickers": [
+    "SAAB-B"
    ]
   },
   {

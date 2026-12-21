@@ -93,6 +93,24 @@
     "MRVL"
    ],
    "added": "2026-12-18"
+  },
+  {
+   "key": "2026-12-18|k2",
+   "iso": "2026-12-18",
+   "d": "18 dec",
+   "t": "Bank of Japans räntebesked.",
+   "s": "Bank of Japan höjde styrräntan med 0,25 procentenheter till 1,5 procent den 18 december, den tredje höjningen i år, efter en omröstning på 7–2 i direktionen. Kärninflationen hade nått 2,6 procent och yenen var fortsatt svag. BoJ-chefen Kazuo Ueda ville inte säga när nästa höjning kommer, men en Reuters-enkät pekar mot 1,75 procent i mars 2027.",
+   "tickers": [],
+   "added": "2026-12-21"
+  },
+  {
+   "key": "2026-12-18|japans centralbank väntas hö",
+   "iso": "2026-12-18",
+   "d": "17–18 dec",
+   "t": "Japans centralbank väntas höja räntan till 1,50 procent.",
+   "s": "Bank of Japan höjde styrräntan med 0,25 procentenheter till 1,5 procent den 18 december, den tredje höjningen i år, efter en omröstning på 7–2 i direktionen. Kärninflationen hade nått 2,6 procent och yenen var fortsatt svag. BoJ-chefen Kazuo Ueda ville inte säga när nästa höjning kommer, men en Reuters-enkät pekar mot 1,75 procent i mars 2027.",
+   "tickers": [],
+   "added": "2026-12-21"
   }
  ]
 }
