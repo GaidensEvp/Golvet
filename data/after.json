@@ -88,7 +88,6 @@
    "t": "Micron rapporterar kvartalssiffror efter börsstängning i USA.",
    "s": "Micron redovisade enligt bolagets egen rapport en omsättning på 63,61 miljarder dollar och ett justerat resultat per aktie på 39,93 dollar för sitt första kvartal räkenskapsåret 2027, båda över analytikernas förväntningar, och uppgav att man redan kontrakterat det mesta av sin HBM-minneskapacitet för hela 2027 till höjda priser.",
    "tickers": [
-    "NVDA",
     "TSM",
     "MRVL"
    ],
@@ -111,6 +110,26 @@
    "s": "Bank of Japan höjde styrräntan med 0,25 procentenheter till 1,5 procent den 18 december, den tredje höjningen i år, efter en omröstning på 7–2 i direktionen. Kärninflationen hade nått 2,6 procent och yenen var fortsatt svag. BoJ-chefen Kazuo Ueda ville inte säga när nästa höjning kommer, men en Reuters-enkät pekar mot 1,75 procent i mars 2027.",
    "tickers": [],
    "added": "2026-12-21"
+  },
+  {
+   "key": "2026-12-19|amerikanska läkemedelsmyndig",
+   "iso": "2026-12-19",
+   "d": "19 dec",
+   "t": "Amerikanska läkemedelsmyndigheten väntas besluta om Hansa Biopharmas njurtransplantationsläkemedel imlifidase.",
+   "s": "FDA utfärdade den 18 december ett Complete Response Letter för imlifidase, enligt Hansa Biopharmas pressmeddelande samma dag. Beskedet pekar på brister vid en FDA-inspektion av en extern tillverkningsanläggning — inga brister i klinisk säkerhet eller effekt flaggades. Samma vecka validerade EU:s läkemedelsmyndighet EMA en ansökan om fullt marknadsgodkännande för samma läkemedel i Europa.",
+   "tickers": [
+    "HNSA"
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "key": "2026-12-21|kinas centralbank väntas läm",
+   "iso": "2026-12-21",
+   "d": "21 dec",
+   "t": "Kinas centralbank väntas lämna sin ränta oförändrad.",
+   "s": "PBOC lämnade både den ettåriga och den femåriga referensräntan (LPR) oförändrade, enligt FXStreet den 22 december — artonde raka månaden utan förändring, i linje med samtliga tillfrågade analytikers förväntningar.",
+   "tickers": [],
+   "added": "2026-12-22"
   }
  ]
 }

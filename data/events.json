@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-07",
-   "d": "7 dec",
-   "t": "Acceptfristen för Telenor Sveriges bud på Bahnhof löper ut.",
-   "tickers": [
-    "BAHN-B"
-   ]
-  },
-  {
    "iso": "2026-12-08",
    "d": "8 dec",
    "t": "Acceptfristen för Vusions bud på Pricer inleds.",
@@ -50,9 +42,7 @@
    "iso": "2026-12-10",
    "d": "10 dec",
    "t": "En möjlig uppföljande senatsutfrågning om Nvidias exportkontroller (enligt en ännu obekräftad uppgift).",
-   "tickers": [
-    "NVDA"
-   ]
+   "tickers": []
   },
   {
    "iso": "2026-12-10",
@@ -108,7 +98,6 @@
    "d": "17 dec",
    "t": "Micron rapporterar kvartalssiffror efter börsstängning i USA.",
    "tickers": [
-    "NVDA",
     "TSM",
     "MRVL"
    ]
@@ -176,7 +165,6 @@
    "d": "21 dec",
    "t": "USA:s övergångsperiod för AI-kretsleveranser till Kina löper ut.",
    "tickers": [
-    "NVDA",
     "TSM"
    ]
   },
@@ -219,6 +207,22 @@
    ]
   },
   {
+   "iso": "2026-12-26",
+   "d": "24–26 dec",
+   "t": "Första föreslagna ryska eldupphörsfönstret i Ukraina.",
+   "tickers": [
+    "SAAB-B"
+   ]
+  },
+  {
+   "iso": "2026-12-28",
+   "d": "28 dec",
+   "t": "EU:s läkemedelsmyndighet EMA inleder sin granskning av Hansa Biopharmas ansökan om fullt marknadsgodkännande för Idefirix.",
+   "tickers": [
+    "HNSA"
+   ]
+  },
+  {
    "iso": "2026-12-31",
    "d": "31 dec",
    "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
@@ -231,6 +235,30 @@
    "iso": "2026-12-31",
    "d": "31 dec–2 jan",
    "t": "Ytterligare ett föreslaget ryskt eldupphörsfönster kring nyår.",
+   "tickers": [
+    "SAAB-B"
+   ]
+  },
+  {
+   "iso": "2026-12-31",
+   "d": "31 dec",
+   "t": "Broadcom betalar sin höjda kvartalsutdelning.",
+   "tickers": [
+    "AVGO"
+   ]
+  },
+  {
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Andra föreslagna ryska eldupphörsfönstret i Ukraina.",
+   "tickers": [
+    "SAAB-B"
+   ]
+  },
+  {
+   "iso": "2027-01-08",
+   "d": "6–8 jan",
+   "t": "Tredje föreslagna ryska eldupphörsfönstret i Ukraina.",
    "tickers": [
     "SAAB-B"
    ]
@@ -253,7 +281,6 @@
    "t": "Federal Reserve har sitt första räntemöte för 2027.",
    "tickers": [
     "AMD",
-    "NVDA",
     "MRVL",
     "ORCL",
     "JPM"

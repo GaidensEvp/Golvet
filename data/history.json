@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-22",
-   "t": [
-    "RHM",
-    "SAAB-B",
-    "SEB-A",
-    "ESSITY-B",
-    "SAND",
-    "BEIJ-B",
-    "GETI-B",
-    "FCX",
-    "NFLX",
-    "UNH"
-   ]
-  },
-  {
    "d": "2026-10-23",
    "t": [
     "NVDA",
@@ -637,6 +622,21 @@
     "NVS",
     "GRAL",
     "CAPR"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "t": [
+    "AVGO",
+    "MU",
+    "UAL",
+    "SAAB-B",
+    "ATCO-A",
+    "BOL",
+    "SEB-A",
+    "EVO",
+    "HNSA",
+    "VOLV-B"
    ]
   }
  ]
