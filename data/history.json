@@ -1,22 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-23",
-   "t": [
-    "NVDA",
-    "MRVL",
-    "SEB-A",
-    "SAND",
-    "ATCO-A",
-    "BOL",
-    "VOLV-B",
-    "ELUX-B",
-    "NFLX",
-    "UNH",
-    "RHM"
-   ]
-  },
-  {
    "d": "2026-10-26",
    "t": [
     "SAND",
@@ -637,6 +621,21 @@
     "EVO",
     "HNSA",
     "VOLV-B"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "t": [
+    "UAL",
+    "AAL",
+    "SAND",
+    "MA",
+    "TSM",
+    "COP",
+    "FRO",
+    "ASML",
+    "FCX",
+    "SECARE"
    ]
   }
  ]

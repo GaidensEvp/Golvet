@@ -1,50 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-08",
-   "d": "8 dec",
-   "t": "Acceptfristen för Vusions bud på Pricer inleds.",
-   "tickers": [
-    "PRIC-B"
-   ]
-  },
-  {
-   "iso": "2026-12-09",
-   "d": "9 dec",
-   "t": "Federal Reserves nästa räntebesked.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-09",
-   "d": "9 dec",
-   "t": "Federal Reserve lämnar sitt nästa räntebesked.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-09",
-   "d": "8–9 dec",
-   "t": "Fed lämnar sitt nästa räntebesked.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-09",
-   "d": "9 dec",
-   "t": "Federal Reserve lämnar nästa räntebesked.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-09",
-   "d": "9 dec",
-   "t": "Federal Reserve lämnar räntebesked.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-10",
-   "d": "10 dec",
-   "t": "En möjlig uppföljande senatsutfrågning om Nvidias exportkontroller (enligt en ännu obekräftad uppgift).",
-   "tickers": []
-  },
-  {
    "iso": "2026-12-10",
    "d": "9–10 dec",
    "t": "Den amerikanska centralbanken lämnar räntebesked, och dess styrelse röstar samma dag om nya kapitalregler för storbanker.",
@@ -215,6 +171,12 @@
    ]
   },
   {
+   "iso": "2026-12-26",
+   "d": "24–26 dec",
+   "t": "Första av tre föreslagna ryska eldupphörsfönster i Ukraina, redan ifrågasatt av fortsatta attacker.",
+   "tickers": []
+  },
+  {
    "iso": "2026-12-28",
    "d": "28 dec",
    "t": "EU:s läkemedelsmyndighet EMA inleder sin granskning av Hansa Biopharmas ansökan om fullt marknadsgodkännande för Idefirix.",
@@ -254,6 +216,18 @@
    "tickers": [
     "SAAB-B"
    ]
+  },
+  {
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Nästa föreslagna ryska eldupphörsperiod i Ukraina.",
+   "tickers": []
+  },
+  {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "EU:s förbud mot import av rysk flytande naturgas (LNG) träder i kraft.",
+   "tickers": []
   },
   {
    "iso": "2027-01-08",
