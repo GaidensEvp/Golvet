@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-26",
-   "t": [
-    "SAND",
-    "BOL",
-    "SEB-A",
-    "NFLX",
-    "UNH",
-    "ABB",
-    "INVE-B",
-    "SAAB-B",
-    "EGTX",
-    "MAERSK-B",
-    "ORCL",
-    "MRVL"
-   ]
-  },
-  {
    "d": "2026-10-27",
    "t": [
     "ORCL",
@@ -636,6 +619,21 @@
     "ASML",
     "FCX",
     "SECARE"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "t": [
+    "NVDA",
+    "AMD",
+    "VISC",
+    "GREEN",
+    "EQNR",
+    "GLEN",
+    "TM",
+    "AZN",
+    "ING",
+    "SCA-B"
    ]
   }
  ]

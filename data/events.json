@@ -1,22 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-10",
-   "d": "9–10 dec",
-   "t": "Den amerikanska centralbanken lämnar räntebesked, och dess styrelse röstar samma dag om nya kapitalregler för storbanker.",
-   "tickers": [
-    "SEB-A"
-   ]
-  },
-  {
-   "iso": "2026-12-10",
-   "d": "9–10 dec",
-   "t": "Fed-besked (FOMC) och en omröstning om nya kapitalregler för storbanker (Basel).",
-   "tickers": [
-    "SEB-A"
-   ]
-  },
-  {
    "iso": "2026-12-11",
    "d": "11 dec",
    "t": "Den amerikanska tillfälliga budgetlagen löper ut.",
@@ -185,6 +169,16 @@
    ]
   },
   {
+   "iso": "2026-12-28",
+   "d": "28 dec",
+   "t": "Stockholmsbörsen öppnar igen efter julledigheten.",
+   "tickers": [
+    "VISC",
+    "GREEN",
+    "SCA-B"
+   ]
+  },
+  {
    "iso": "2026-12-31",
    "d": "31 dec",
    "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
@@ -230,12 +224,27 @@
    "tickers": []
   },
   {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "Trumps egen deadline för att avgöra det amerikanska exportkontrollpaketet mot Kina.",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ]
+  },
+  {
    "iso": "2027-01-08",
    "d": "6–8 jan",
    "t": "Tredje föreslagna ryska eldupphörsfönstret i Ukraina.",
    "tickers": [
     "SAAB-B"
    ]
+  },
+  {
+   "iso": "2027-01-09",
+   "d": "9 jan",
+   "t": "178 amerikanska tulluteslutningar mot Kina löper ut om de inte förlängs.",
+   "tickers": []
   },
   {
    "iso": "2027-01-10",
