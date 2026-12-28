@@ -1,15 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-11",
-   "d": "11 dec",
-   "t": "Den amerikanska tillfälliga budgetlagen löper ut.",
-   "tickers": [
-    "RHM",
-    "AIR"
-   ]
-  },
-  {
    "iso": "2026-12-14",
    "d": "14 dec",
    "t": "Oracle väntas rapportera sitt andra kvartal för räkenskapsåret 2027.",
@@ -179,6 +170,12 @@
    ]
   },
   {
+   "iso": "2026-12-30",
+   "d": "30 dec–1 jan",
+   "t": "Nästa föreslagna vapenvilefönster mellan Ryssland och Ukraina.",
+   "tickers": []
+  },
+  {
    "iso": "2026-12-31",
    "d": "31 dec",
    "t": "SEB:s nya kapitalkrav och pausade återköp träder i kraft, och Ericssons ledningsomställning blir formell.",
@@ -233,6 +230,14 @@
    ]
   },
   {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "EU:s nya Basel III-marknadsriskregler (FRTB) träder i kraft.",
+   "tickers": [
+    "ING"
+   ]
+  },
+  {
    "iso": "2027-01-08",
    "d": "6–8 jan",
    "t": "Tredje föreslagna ryska eldupphörsfönstret i Ukraina.",
@@ -257,6 +262,22 @@
    "d": "10 jan 2027",
    "t": "Handelsvapenvilan mellan USA och Kina löper ut om den inte förlängs skriftligt.",
    "tickers": []
+  },
+  {
+   "iso": "2027-01-15",
+   "d": "15 jan",
+   "t": "Teckningsperioden i Green Landscapings nyemission löper ut.",
+   "tickers": [
+    "GREEN"
+   ]
+  },
+  {
+   "iso": "2027-01-25",
+   "d": "25 jan",
+   "t": "Viscaria håller extra bolagsstämma om en kapitalhöjning.",
+   "tickers": [
+    "VISC"
+   ]
   },
   {
    "iso": "2027-01-27",
