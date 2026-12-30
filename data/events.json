@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-14",
-   "d": "14 dec",
-   "t": "Oracle väntas rapportera sitt andra kvartal för räkenskapsåret 2027.",
-   "tickers": [
-    "ORCL"
-   ]
-  },
-  {
    "iso": "2026-12-16",
    "d": "16 dec",
    "t": "Riksbankens nästa penningpolitiska rapport.",
@@ -215,6 +207,12 @@
    "tickers": []
   },
   {
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Nytt vapenvilofönster mellan Ryssland och Ukraina.",
+   "tickers": []
+  },
+  {
    "iso": "2027-01-01",
    "d": "1 jan",
    "t": "EU:s förbud mot import av rysk flytande naturgas (LNG) träder i kraft.",
@@ -238,12 +236,37 @@
    ]
   },
   {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "USA:s nya exportlag mot kinesisk halvledarindustri blir lag utan presidentens underskrift.",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "ASML"
+   ]
+  },
+  {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "EU:s nya kapitalregler för bankernas marknadsrisk (Basel III/FRTB) börjar gälla.",
+   "tickers": [
+    "SEB-A",
+    "TD"
+   ]
+  },
+  {
    "iso": "2027-01-08",
    "d": "6–8 jan",
    "t": "Tredje föreslagna ryska eldupphörsfönstret i Ukraina.",
    "tickers": [
     "SAAB-B"
    ]
+  },
+  {
+   "iso": "2027-01-08",
+   "d": "6–8 jan",
+   "t": "Nästa planerade vapenvilofönster kring den ortodoxa julen.",
+   "tickers": []
   },
   {
    "iso": "2027-01-09",

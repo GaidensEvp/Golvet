@@ -1,23 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-28",
-   "t": [
-    "ORCL",
-    "ABB",
-    "BOL",
-    "TSM",
-    "SEB-A",
-    "SAND",
-    "SAAB-B",
-    "ERIC-B",
-    "VOLCAR-B",
-    "NVDA",
-    "MRVL",
-    "INVE-B"
-   ]
-  },
-  {
    "d": "2026-10-29",
    "t": [
     "SHEL",
@@ -632,6 +615,22 @@
     "VISC",
     "ING",
     "AMZN"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "t": [
+    "NVDA",
+    "AVGO",
+    "ASML",
+    "SEB-A",
+    "ATCO-A",
+    "MSFT",
+    "PFE",
+    "COP",
+    "TD",
+    "LTMC",
+    "BOL"
    ]
   }
  ]
