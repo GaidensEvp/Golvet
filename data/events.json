@@ -1,16 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-16",
-   "d": "16 dec",
-   "t": "Riksbankens nästa penningpolitiska rapport.",
-   "tickers": [
-    "NDA-SE",
-    "SHB-A",
-    "SWED-A"
-   ]
-  },
-  {
    "iso": "2026-12-17",
    "d": "17 dec",
    "t": "ECB:s räntebesked och EU-toppmöte om Lagardes efterträdare.",
@@ -213,6 +203,12 @@
    "tickers": []
   },
   {
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Nyårets vapenvilofönster mellan Ryssland och Ukraina.",
+   "tickers": []
+  },
+  {
    "iso": "2027-01-01",
    "d": "1 jan",
    "t": "EU:s förbud mot import av rysk flytande naturgas (LNG) träder i kraft.",
@@ -252,6 +248,15 @@
    "tickers": [
     "SEB-A",
     "TD"
+   ]
+  },
+  {
+   "iso": "2027-01-01",
+   "d": "1 jan",
+   "t": "USA:s exportlag mot halvledare till Kina träder i kraft utan presidentens underskrift.",
+   "tickers": [
+    "NVDA",
+    "TSM"
    ]
   },
   {

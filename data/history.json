@@ -1,22 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-29",
-   "t": [
-    "SHEL",
-    "FTI",
-    "LYG",
-    "HLN",
-    "SKF-B",
-    "VOLCAR-B",
-    "SEB-A",
-    "BOL",
-    "ATCO-A",
-    "MRVL",
-    "INVE-B"
-   ]
-  },
-  {
    "d": "2026-10-30",
    "t": [
     "BP",
@@ -631,6 +615,21 @@
     "TD",
     "LTMC",
     "BOL"
+   ]
+  },
+  {
+   "d": "2026-12-31",
+   "t": [
+    "NVDA",
+    "TSM",
+    "EVO",
+    "SKF-B",
+    "HNSA",
+    "SHB-A",
+    "AXFO",
+    "SAAB-B",
+    "FCX",
+    "SCA-B"
    ]
   }
  ]
