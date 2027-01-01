@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "d": "2026-10-30",
-   "t": [
-    "BP",
-    "AZN",
-    "AAF",
-    "SEB-A",
-    "SWED-A",
-    "BOL",
-    "MRVL",
-    "RHM",
-    "DHI",
-    "GETI-B"
-   ]
-  },
-  {
    "d": "2026-11-02",
    "t": [
     "INTC",
@@ -630,6 +615,21 @@
     "SAAB-B",
     "FCX",
     "SCA-B"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "t": [
+    "TSM",
+    "ASML",
+    "BOL",
+    "SEB-A",
+    "NDA-SE",
+    "HM-B",
+    "GBK",
+    "FRO",
+    "INSM",
+    "RHM"
    ]
   }
  ]

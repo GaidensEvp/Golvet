@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "iso": "2026-12-17",
-   "d": "17 dec",
-   "t": "ECB:s räntebesked och EU-toppmöte om Lagardes efterträdare.",
-   "tickers": []
-  },
-  {
-   "iso": "2026-12-17",
-   "d": "17 dec",
-   "t": "Micron rapporterar kvartalssiffror efter börsstängning i USA.",
-   "tickers": [
-    "TSM",
-    "MRVL"
-   ]
-  },
-  {
    "iso": "2026-12-18",
    "d": "18 dec",
    "t": "Bank of Japans räntebesked.",
@@ -274,6 +259,12 @@
    "tickers": []
   },
   {
+   "iso": "2027-01-08",
+   "d": "6–8 jan",
+   "t": "Ytterligare ett föreslaget vapenvilofönster inför den ortodoxa julen.",
+   "tickers": []
+  },
+  {
    "iso": "2027-01-09",
    "d": "9 jan",
    "t": "178 amerikanska tulluteslutningar mot Kina löper ut om de inte förlängs.",
@@ -290,6 +281,15 @@
    "d": "10 jan 2027",
    "t": "Handelsvapenvilan mellan USA och Kina löper ut om den inte förlängs skriftligt.",
    "tickers": []
+  },
+  {
+   "iso": "2027-01-10",
+   "d": "10 jan",
+   "t": "Kinas egen paus i exportrestriktioner för sällsynta jordartsmetaller löper ut.",
+   "tickers": [
+    "TSM",
+    "ASML"
+   ]
   },
   {
    "iso": "2027-01-15",
@@ -324,6 +324,30 @@
    "t": "H&M rapporterar helåret.",
    "tickers": [
     "HM-B"
+   ]
+  },
+  {
+   "iso": "2027-01-28",
+   "d": "28 jan",
+   "t": "Nordea lämnar bokslutskommuniké.",
+   "tickers": [
+    "NDA-SE"
+   ]
+  },
+  {
+   "iso": "2027-02-03",
+   "d": "3 feb",
+   "t": "Boliden rapporterar och ger första uppföljningen av sin tuffa 2027-guidning.",
+   "tickers": [
+    "BOL"
+   ]
+  },
+  {
+   "iso": "2027-02-26",
+   "d": "26 feb",
+   "t": "Goodbye Kansas Group lämnar bokslutskommuniké.",
+   "tickers": [
+    "GBK"
    ]
   }
  ]

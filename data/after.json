@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "key": "2026-12-17|micron rapporterar kvartalss",
-   "iso": "2026-12-17",
-   "d": "17 dec",
-   "t": "Micron rapporterar kvartalssiffror efter börsstängning i USA.",
-   "s": "Micron redovisade enligt bolagets egen rapport en omsättning på 63,61 miljarder dollar och ett justerat resultat per aktie på 39,93 dollar för sitt första kvartal räkenskapsåret 2027, båda över analytikernas förväntningar, och uppgav att man redan kontrakterat det mesta av sin HBM-minneskapacitet för hela 2027 till höjda priser.",
-   "tickers": [
-    "TSM",
-    "MRVL"
-   ],
-   "added": "2026-12-18"
-  },
-  {
    "key": "2026-12-18|k2",
    "iso": "2026-12-18",
    "d": "18 dec",
@@ -76,6 +64,42 @@
    "s": "Det tvådagars vapenstilleståndet löpte ut fredagen 26 december utan några större, bekräftade attacker, men båda sidor anklagade varandra för omfattande brott under tiden det gällde, enligt internationell rapportering 25–26 december. Ryssland uppgav tusentals ukrainska överträdelser, och Ukrainas generalstab rapporterade över hundra ryska attacker med döda och skadade. Nästa vapenvilefönster är planerat till 30 december–1 januari.",
    "tickers": [],
    "added": "2026-12-28"
+  },
+  {
+   "key": "2026-12-30|nästa föreslagna vapenvilefö",
+   "iso": "2026-12-30",
+   "d": "30 dec–1 jan",
+   "t": "Nästa föreslagna vapenvilefönster mellan Ryssland och Ukraina.",
+   "s": "En sista omgång av en stor fångutväxling (totalt 3 400 personer) mellan Ryssland och Ukraina genomfördes 30–31 december. Samtidigt rapporterades nya ryska drönarattacker mot Ukraina bara timmar innan vapenvilan skulle träda i kraft, vilket visar att läget fortsatt är skört, enligt Kyiv Independent och Channel4 (29–31 dec).",
+   "tickers": [],
+   "added": "2027-01-01"
+  },
+  {
+   "key": "2026-12-31|ytterligare ett föreslaget r",
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Ytterligare ett föreslaget ryskt eldupphörsfönster kring nyår.",
+   "s": "En sista omgång av en stor fångutväxling (totalt 3 400 personer) mellan Ryssland och Ukraina genomfördes 30–31 december. Samtidigt rapporterades nya ryska drönarattacker mot Ukraina bara timmar innan vapenvilan skulle träda i kraft, enligt Kyiv Independent och Channel4 (29–31 dec).",
+   "tickers": [],
+   "added": "2027-01-01"
+  },
+  {
+   "key": "2026-12-31|andra föreslagna ryska eldup",
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Andra föreslagna ryska eldupphörsfönstret i Ukraina.",
+   "s": "En sista omgång av en stor fångutväxling (totalt 3 400 personer) mellan Ryssland och Ukraina genomfördes 30–31 december. Samtidigt rapporterades nya ryska drönarattacker mot Ukraina bara timmar innan vapenvilan skulle träda i kraft, enligt Kyiv Independent och Channel4 (29–31 dec).",
+   "tickers": [],
+   "added": "2027-01-01"
+  },
+  {
+   "key": "2026-12-31|nytt vapenvilofönster mellan",
+   "iso": "2026-12-31",
+   "d": "31 dec–2 jan",
+   "t": "Nytt vapenvilofönster mellan Ryssland och Ukraina.",
+   "s": "En sista omgång av en stor fångutväxling (totalt 3 400 personer) mellan Ryssland och Ukraina genomfördes 30–31 december. Samtidigt rapporterades nya ryska drönarattacker mot Ukraina bara timmar innan vapenvilan skulle träda i kraft, enligt Kyiv Independent och Channel4 (29–31 dec).",
+   "tickers": [],
+   "added": "2027-01-01"
   }
  ]
 }
